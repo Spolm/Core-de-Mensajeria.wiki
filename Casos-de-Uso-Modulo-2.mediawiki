@@ -1,0 +1,108 @@
+=='''Modulo 2: Gestión de Compañias.'''==
+
+==='''CU_M2_01: Crear Compañia'''===
+{| 
+!Caso de uso
+|Crear Compañia
+|- 
+!Código
+|CU_M2_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Usuario registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se crea la compañia.
+|-
+!Condición Final de Fallo
+|No se crea la compañia.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|Presionar el botón “Agregar Compañia”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona el botón “Agregar Compañia”.
+*2. El sistema muestra la ventana con el formulario de creación.
+*3. El usuario llena los campos con los datos de la compañia: Nombre de la compañia, descripción, status. Luego presiona el botón “Guardar”.
+*4. El sistema valida que la información introducida tenga la sintaxis correcta y guarda la compañia.
+*5. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El usuario se sale de la ventana. El caso de uso termina.
+*4.1. La sintaxis es incorrecta.
+**4.1.1. Se muestra mensaje de error. Se regresa al paso 3.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
+
+
+==='''CU_M2_03: Desactivar Compañia'''===
+{| 
+!Caso de uso
+|Desactivar Compañia
+|- 
+!Código
+|CU_M2_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Usuario registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se desactiva la compañia.
+|-
+!Condición Final de Fallo
+|No se desactiva la compañia.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|Presionar el botón “Desactivar Compañia”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona el botón “Desactivar Compañia”.
+*2. El sistema muestra ventana de confirmación de desactivación.
+*3. El usuario presiona el botón “Aceptar”.
+*4. El sistema desactiva la compañia.
+*5. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El usuario presiona el botón “Cancelar”. El caso de uso termina.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
