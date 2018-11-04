@@ -1,5 +1,7 @@
 ﻿# Core de Mensajeria
 
+Integrantes del Proyecto:
+
 | N° Módulo|       Módulo                                         |       Integrante        |     N° de Grupo    |
 | :-------:|:----------------------------------------------------:|:-----------------------:|:------------------:|
 | 1 |Módulo para la gestión de ingreso, recuperación de clave y dashboard landing page           |  Alexander Garcia    | 1 | 
