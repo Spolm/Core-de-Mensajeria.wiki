@@ -15,7 +15,7 @@
    + [Especificación de Estándar](https://github.com/Spolm/Core-de-Mensajeria/wiki/Requerimientos)
    + [Requerimientos Funcionales](https://github.com/Spolm/Core-de-Mensajeria/wiki/Requerimientos-Funcionales)
    + [Requerimientos No Funcionales](https://github.com/Spolm/Core-de-Mensajeria/wiki/Requerimientos-No-Funcionales)
-* [Casos de Uso](hhttps://github.com/Spolm/Core-de-Mensajeria/wiki/Casos-de-Uso)
+* [Casos de Uso](https://github.com/Spolm/Core-de-Mensajeria/wiki/Casos-de-Uso)
   
 * [Diagramas de Casos de Uso](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagramas-de-Casos-de-Usos)
 
