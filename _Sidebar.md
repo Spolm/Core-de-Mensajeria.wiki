@@ -29,12 +29,6 @@
    +
 * [Diagramas de Casos de Uso]
    +
-* [Vista de Seguridad](https://github.com/Spolm/Core-de-Mensajeria/wiki/Vista-de-Seguridad)
-* [Vista de Implementación](https://github.com/Spolm/Core-de-Mensajeria/wiki/Vista-de-Implementaci%C3%B3n)
-* [Calidad]
 * [Diagrama ER]
 * [Diagrama de Clases]
 * [Diagrama de Secuencia]
-* [Diagrama de Actividades]
-* [Diagrama de Despliegue]
-* [Diagrama de Componentes]
