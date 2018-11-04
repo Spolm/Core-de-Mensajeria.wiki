@@ -2,10 +2,10 @@
 ## Documento ERS
 * [Introducción](https://github.com/Spolm/Core-de-Mensajeria/wiki/Introducci%C3%B3n)
    + [Propósito](https://github.com/Spolm/Core-de-Mensajeria/wiki/Prop%C3%B3sito)
-   + [Ámbito del Sistema](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
-   + [Definiciones, Acrónimos y Abreviaciones](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
-   + [Referencias](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
-   + [Resumen](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
+   + [Ámbito del Sistema]
+   + [Definiciones, Acrónimos y Abreviaciones]
+   + [Referencias]
+   + [Resumen]
 * [Descripción General](https://github.com/Spolm/Core-de-Mensajeria/wiki/Descripci%C3%B3n-General)
    + [Perspectiva del Producto](https://github.com/Spolm/Core-de-Mensajeria/wiki/Descripci%C3%B3n-General)
    + [Funciones del Producto](https://github.com/Spolm/Core-de-Mensajeria/wiki/Descripci%C3%B3n-General)
@@ -16,7 +16,6 @@
    + [Requerimientos Funcionales](https://github.com/Spolm/Core-de-Mensajeria/wiki/Requerimientos-Funcionales)
    + [Requerimientos No Funcionales](https://github.com/Spolm/Core-de-Mensajeria/wiki/Requerimientos-No-Funcionales)
 * [Casos de Uso](https://github.com/Spolm/Core-de-Mensajeria/wiki/Casos-de-Uso)
-  
 * [Diagramas de Casos de Uso](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagramas-de-Casos-de-Usos)
 
 
@@ -25,10 +24,8 @@
 * [Representación Arquitectónica](https://github.com/Spolm/Core-de-Mensajeria/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
 * [Metas de la Arquitectura y Restricciones](https://github.com/Spolm/Core-de-Mensajeria/wiki/Metas-de-la-Arquitectura-y-Restricciones)
 * [Vista Lógica](https://github.com/Spolm/Core-de-Mensajeria/wiki/Vista-L%C3%B3gica)
-* [Casos de Uso]
-   +
-* [Diagramas de Casos de Uso]
-   +
+* [Casos de Uso](https://github.com/Spolm/Core-de-Mensajeria/wiki/Casos-de-Uso)
+* [Diagramas de Casos de Uso](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagramas-de-Casos-de-Usos)
 * [Diagrama ER]
 * [Diagrama de Clases]
 * [Diagrama de Secuencia]
