@@ -1,7 +1,7 @@
 ## Índice
 ## Documento ERS
-* [Introducción](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
-   + [Propósito](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
+* [Introducción](https://github.com/Spolm/Core-de-Mensajeria/wiki/Introducci%C3%B3n)
+   + [Propósito](https://github.com/Spolm/Core-de-Mensajeria/wiki/Prop%C3%B3sito)
    + [Ámbito del Sistema](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
    + [Definiciones, Acrónimos y Abreviaciones](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
    + [Referencias](https://github.com/Spolm/Core-de-Mensajeria/wiki/Core-de-Mensajeria)
