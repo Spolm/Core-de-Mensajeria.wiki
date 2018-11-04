@@ -1,4 +1,4 @@
-=='''Modulo 1: Modulo para la gestión de ingreso, recuperación de clave y dashboard landing page.'''==
+=='''Modulo 1: Módulo para la gestión de ingreso, recuperación de clave y dashboard landing page.'''==
 
 ==='''CU_M1_01: Ingresar al sistema'''===
 {| 
