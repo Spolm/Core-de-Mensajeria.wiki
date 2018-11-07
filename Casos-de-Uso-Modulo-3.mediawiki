@@ -1,1 +1,213 @@
- s
+=='''Modulo 3: Gestión de Campañas.'''==
+
+==='''CU_M3_01: Crear Campaña'''===
+{| 
+!Caso de uso
+|Crear Compañia
+|- 
+!Código
+|CU_M3_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Administrador registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se crea la campaña.
+|-
+!Condición Final de Fallo
+|No se crea la campaña.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|Presionar el botón “Agregar Campaña”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador presiona el botón “Agregar Campaña”.
+*2. El sistema muestra la ventana con el formulario de creación.
+*3. El administrador llena los campos con los datos de la campaña: Nombre de la campaña, descripción, status fecha inicio, fecha fin. Luego presiona el botón “Guardar”.
+*4. El sistema valida que la información introducida tenga la sintaxis correcta y guarda la campaña.
+*5. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El administrador se sale de la ventana. El caso de uso termina.
+*4.1. La sintaxis es incorrecta.
+**4.1.1. Se muestra mensaje de error. Se regresa al paso 3.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
+
+
+==='''CU_M3_02: Editar Campaña'''===
+{| 
+!Caso de uso
+|Editar Campaña
+|- 
+!Código
+|CU_M3_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Administrador registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se edita satisfactoriamente la compañia.
+|-
+!Condición Final de Fallo
+|No se edita la compañia.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|Presionar el botón “Editar Compañia”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador presiona el botón “Editar Compañia”.
+*2. El sistema muestra la ventana con el formulario de creación.
+*3. El administrador edita los campos con los datos de la compañia que desea cambiar: Nombre de la compañia, descripción, status. Luego presiona el botón “Guardar”.
+*4. El sistema valida que la información introducida tenga la sintaxis correcta y actualiza la información de la compañia.
+*5. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El administrador se sale de la ventana. El caso de uso termina.
+*4.1. La sintaxis es incorrecta.
+**4.1.1. Se muestra mensaje de error. Se regresa al paso 3.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
+
+
+
+==='''CU_M2_03: Desactivar Compañia'''===
+{| 
+!Caso de uso
+|Desactivar Compañia
+|- 
+!Código
+|CU_M2_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Administrador registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se desactiva la compañia.
+|-
+!Condición Final de Fallo
+|No se desactiva la compañia.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|Presionar el botón “Desactivar Compañia”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador presiona el botón “Desactivar Compañia”.
+*2. El sistema muestra ventana de confirmación de desactivación.
+*3. El administrador presiona el botón “Aceptar”.
+*4. El sistema desactiva la compañia.
+*5. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El administrador presiona el botón “Cancelar”. El caso de uso termina.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
+
+==='''CU_M3_04: Consultar Compañia'''===
+{| 
+!Caso de uso
+|Consultar Compañia
+|- 
+!Código
+|CU_M2_04
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Administrador registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se consulta la información de la compañia.
+|-
+!Condición Final de Fallo
+|No se consulta la información de la compañia.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|Presionar el botón “Consultar Compañia”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador presiona el botón “Consultar Compañia”.
+*2. El sistema muestra ventana con información de la compañia.
+*3. El administrador presiona el botón “Regresar”.
+*4. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+|-
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+
+|}
