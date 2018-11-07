@@ -3,7 +3,7 @@
 ==='''CU_M3_01: Crear Campaña'''===
 {| 
 !Caso de uso
-|Crear Compañia
+|Crear Campaña
 |- 
 !Código
 |CU_M3_01
@@ -69,24 +69,24 @@
 *1. Administrador registrado en el sistema.
 |-
 !Condición Final del Éxito
-|Se edita satisfactoriamente la compañia.
+|Se edita satisfactoriamente la campaña.
 |-
 !Condición Final de Fallo
-|No se edita la compañia.
+|No se edita la campaña.
 |-
 !Actor Primario
 |Administrador del sistema.
 |-
 !Disparador
-|Presionar el botón “Editar Compañia”
+|Presionar el botón “Editar Campaña”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El administrador presiona el botón “Editar Compañia”.
-*2. El sistema muestra la ventana con el formulario de creación.
-*3. El administrador edita los campos con los datos de la compañia que desea cambiar: Nombre de la compañia, descripción, status. Luego presiona el botón “Guardar”.
-*4. El sistema valida que la información introducida tenga la sintaxis correcta y actualiza la información de la compañia.
+*1. El administrador presiona el botón “Editar Campaña”.
+*2. El sistema muestra la ventana con el formulario de edición.
+*3. El administrador edita los campos con los datos de la campaña que desea cambiar: Nombre de la campaña, descripción, status, fecha inicio, fecha fin. Luego presiona el botón “Guardar”.
+*4. El sistema valida que la información introducida tenga la sintaxis correcta y actualiza la información de la campaña.
 *5. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
@@ -111,13 +111,13 @@
 
 
 
-==='''CU_M2_03: Desactivar Compañia'''===
+==='''CU_M3_03: Desactivar Campaña'''===
 {| 
 !Caso de uso
-|Desactivar Compañia
+|Desactivar Campaña
 |- 
 !Código
-|CU_M2_03
+|CU_M3_03
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -125,24 +125,24 @@
 *1. Administrador registrado en el sistema.
 |-
 !Condición Final del Éxito
-|Se desactiva la compañia.
+|Se desactiva la campaña.
 |-
 !Condición Final de Fallo
-|No se desactiva la compañia.
+|No se desactiva la campaña.
 |-
 !Actor Primario
 |Administrador del sistema.
 |-
 !Disparador
-|Presionar el botón “Desactivar Compañia”
+|Presionar el botón “Desactivar Campaña”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El administrador presiona el botón “Desactivar Compañia”.
+*1. El administrador presiona el botón “Desactivar Campaña”.
 *2. El sistema muestra ventana de confirmación de desactivación.
 *3. El administrador presiona el botón “Aceptar”.
-*4. El sistema desactiva la compañia.
+*4. El sistema desactiva la campaña.
 *5. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
@@ -163,13 +163,13 @@
 
 |}
 
-==='''CU_M3_04: Consultar Compañia'''===
+==='''CU_M3_04: Consultar Campaña'''===
 {| 
 !Caso de uso
-|Consultar Compañia
+|Consultar Campaña
 |- 
 !Código
-|CU_M2_04
+|CU_M3_04
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -177,22 +177,22 @@
 *1. Administrador registrado en el sistema.
 |-
 !Condición Final del Éxito
-|Se consulta la información de la compañia.
+|Se consulta la información de la campaña.
 |-
 !Condición Final de Fallo
-|No se consulta la información de la compañia.
+|No se consulta la información de la campaña.
 |-
 !Actor Primario
 |Administrador del sistema.
 |-
 !Disparador
-|Presionar el botón “Consultar Compañia”
+|Presionar el botón “Consultar Campaña”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El administrador presiona el botón “Consultar Compañia”.
-*2. El sistema muestra ventana con información de la compañia.
+*1. El administrador presiona el botón “Consultar Campañas”.
+*2. El sistema muestra ventana con información de las campaña.
 *3. El administrador presiona el botón “Regresar”.
 *4. El caso de uso termina.
 |-
