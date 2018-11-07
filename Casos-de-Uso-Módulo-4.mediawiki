@@ -1,12 +1,12 @@
-=='''Modulo 3: Módulo para la gestión de integradores y canales.'''==
+=='''Modulo 4: Módulo para la gestión de integradores y canales.'''==
 
-==='''CU_M3_01: Visualizar Integradores'''===
+==='''CU_M4_01: Visualizar Integradores'''===
 {| 
 !Caso de uso
 |Visualizar Integradores
 |- 
 !Código
-|CU_M3_01
+|CU_M4_01
 |- 
 !colspan="2"|Precondiciones
 |-
