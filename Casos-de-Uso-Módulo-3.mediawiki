@@ -37,9 +37,9 @@
 |-
 |colspan="2"|
 *2.1. El usuario escoge ver todos los integradores del sistema.
-*2.1.1 El sistema muestra todos los integradores que se encuentran en el sistema independiente del canal.
+**2.1.1 El sistema muestra todos los integradores que se encuentran en el sistema independiente del canal.
 *2.2. El usuario escoge ver todos los integradores del sistema por un canal en específico.
-*2.2.1 El sistema muestra todos los integradores de ese canal que se encuentran en el sistema.
+**2.2.1 El sistema muestra todos los integradores de ese canal que se encuentran en el sistema.
 |-
 |-
 
