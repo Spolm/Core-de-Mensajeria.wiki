@@ -1,1 +1,0 @@
-CU_M08_01: Envío de Mensajes por Aplicación
