@@ -163,7 +163,7 @@
 
 |}
 
-==='''CU_M3_04: Consultar Campaña'''===
+==='''CU_M3_04: Consultar Campañas'''===
 {| 
 !Caso de uso
 |Consultar Campaña
