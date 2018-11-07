@@ -1,0 +1,1 @@
+![Modelo Estrella](http://i67.tinypic.com/n2g3v4.png)
