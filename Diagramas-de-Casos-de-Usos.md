@@ -1,3 +1,4 @@
 # Diagramas de Casos de Usos
 
 * [Módulo 1](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagrama-de-Casos-de-uso-M%C3%B3dulo-1)
+* [Módulo 10](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagrama-de-Caso-de-Uso-M%C3%B3dulo-10)
