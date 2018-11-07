@@ -78,17 +78,11 @@
 |-
 |colspan="2"|
 *1. El usuario realiza una petición de envío del mensaje a través de la aplicación.
-*2. El usuario selecciona la plantilla que desea para enviar el mensaje.
-*3. Se solicita a la API de plantilla la información del modelo seleccionado.
-*4. El sistema se encarga de verificar los parámetros de la plantilla seleccionada con la información suministrada. 
-*5. El usuario indica el canal a ser enviado (vía SMS o Email).
-*6. El mensaje es enviado a los distintos clientes que están asociados.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 *3.1. Si la API de plantilla no envía la información del modelo seleccionado o se pierde la comunicación con dicha API.
-*4.1. Si los parámetros de la plantilla seleccionada y la información suministrada no coinciden y/o falta datos, el sistema le notifica al usuario mediante un mensaje.
 |-
 |-
 
