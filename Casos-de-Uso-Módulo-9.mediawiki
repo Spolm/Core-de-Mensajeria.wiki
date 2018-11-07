@@ -16,7 +16,7 @@
 *3. El usuario debe ser consultor.
 |-
 !Condición Final del Éxito
-|El usuario no puede visualizar las estadísticas.
+|El usuario puede visualizar las estadísticas.
 |-
 !Condición Final de Fallo
 |El usuario no puede visualizar las estadísticas.
