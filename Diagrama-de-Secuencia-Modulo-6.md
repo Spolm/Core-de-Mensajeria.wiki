@@ -1,0 +1,1 @@
+![Diagrama de Secuencias M06](https://i.imgur.com/R99h9Ns.png)
