@@ -28,4 +28,4 @@
 * [Diagramas de Casos de Uso](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagramas-de-Casos-de-Usos)
 * [Diagrama ER](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagrama-ER)
 * [Diagrama de Clases](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagrama-de-Clases)
-* [Diagrama de Secuencia]
+* [Diagrama de Secuencia](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagrama-de-Secuencia)
