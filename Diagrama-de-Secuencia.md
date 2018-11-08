@@ -1,3 +1,3 @@
-# Diagramas de Casos de Usos
+# Diagramas de Secuencia
 
-* [Módulo 1](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagrama-de-Casos-de-uso-M%C3%B3dulo-1)
+* [Módulo 1](https://github.com/Spolm/Core-de-Mensajeria/wiki/Diagrama-de-Secuencia-M%C3%B3dulo-1)
