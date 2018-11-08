@@ -25,3 +25,9 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | CM_RF_04_03 | El sistema permitirá inhabilitar integradores. | Alta |
 | CM_RF_04_04 | El sistema permitirá visualizar todos los canales. | Alta |
 
+
+## Módulo 6
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CM_RF_06_01 | El sistema permitirá visualizar todos las aplicaciones registradas. | Alta |
+
