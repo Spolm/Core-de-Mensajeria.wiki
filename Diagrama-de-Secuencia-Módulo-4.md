@@ -1,1 +1,1 @@
-![Diagrama de secuencia de Módulo 4](https://farm5.staticflickr.com/4910/45049490244_3e94f78e95_b.jpg)
+![Diagrama de secuencia de Módulo 4](https://farm5.staticflickr.com/4890/45049716644_62b12dc7a0_b.jpg)
