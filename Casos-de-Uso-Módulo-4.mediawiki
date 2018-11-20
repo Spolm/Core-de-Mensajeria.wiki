@@ -124,7 +124,7 @@ EN CONSTRUCCION PARA LA ENTREGA 2
 
 |}
 
-==='''CU_M4_04: Inhabilitar Integrador'''===
+==='''CU_M4_04: habilitar Integrador'''===
 {| 
 !Caso de uso
 |Visualizar Integradores
