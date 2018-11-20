@@ -83,3 +83,83 @@ EN CONSTRUCCION PARA LA ENTREGA 2
 |-
 
 |}
+
+==='''CU_M4_03: Inhabilitar Integrador'''===
+{| 
+!Caso de uso
+|Visualizar Integradores
+|- 
+!Código
+|CU_M4_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario esta logueado en el sistema.
+*2. El integrador debe estar habilitado.
+|-
+!Condición Final del Éxito
+|EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!Condición Final de Fallo
+|EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+|-
+
+|}
+
+==='''CU_M4_04: Inhabilitar Integrador'''===
+{| 
+!Caso de uso
+|Visualizar Integradores
+|- 
+!Código
+|CU_M4_04
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario esta logueado en el sistema.
+*2. El integrador debe estar inhabilitado.
+|-
+!Condición Final del Éxito
+|EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!Condición Final de Fallo
+|EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+EN CONSTRUCCION PARA LA ENTREGA 2
+|-
+|-
+
+|}
