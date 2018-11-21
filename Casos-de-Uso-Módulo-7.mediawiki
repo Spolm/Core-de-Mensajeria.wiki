@@ -1,4 +1,4 @@
-='''Módulo 7: Módulo para la gestión de plantillas para SMS, email.'''==
+='''Módulo 7: Módulo para la gestión de plantillas para SMS, email.'''=
 
 ==='''CU_M7_01: Consultar plantilla'''===
 {| 
