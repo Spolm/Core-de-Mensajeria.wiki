@@ -102,10 +102,10 @@
 |-
 
 |}
-==='''CU_M7_01: Consultar plantillas'''===
+==='''CU_M7_03: Crear plantilla'''===
 {| 
 !Caso de uso
-|Crear plantillas
+|Crear plantilla
 |- 
 !Código
 |CU_M7_01
