@@ -137,19 +137,20 @@
 *2. El usuario selecciona la compañía a la que desea crear plantilla.
 *3. El sistema carga los datos de los parámetros, canales, integradores y campañas correspondientes al usuario y a la compañía seleccionada.
 *4. El sistema despliega el formulario al usuario.
-*5. El usuario llena el campo de mensaje.
-*6. El usuario selecciona la campaña, canal e integrador deseados.
-*7. El usuario da click sobre el botón “crear”.
-*8. El sistema registra la plantilla dentro de la base de datos con estatus por defecto de “No aprobada”.
-*9. El usuario creo satisfactoriamente la plantilla.
-*10. El caso de uso termina.
+*5. El usuario llena el formulario llenando el campo de mensaje y seleccionando la campaña, canal e integrador deseados.
+*6. El usuario da click sobre el botón “crear”.
+*7. El sistema registra la plantilla dentro de la base de datos con un estatus por defecto de “No aprobada”.
+*8. El usuario creo satisfactoriamente la plantilla.
+*9. El caso de uso termina.
 |-
 ! colspan="2"|Extensiones
 |-
 |colspan="2"|
 *2.1. El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
+*4.1. El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
 *5.1. El usuario selecciona un parámetro y este es insertado dentro del mensaje: el usuario vuelve al paso 5.
-*5.2 El usuario decide insertar un nuevo parámetro: el usuario vuelve al paso 5.1.
+*5.1.1 El usuario decide insertar un nuevo parámetro: el usuario vuelve al paso 5.1.
+*5.2 El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
 *6.1. El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
 *8.1. El sistema no consigue registrar la plantilla dentro de la base de datos: El caso de uso termina.
 |-
