@@ -11,7 +11,7 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-|1. El administrador esta logueado en el sistema.
+*1. El administrador esta logueado en el sistema.
 |-
 !Condición Final del Éxito
 |El administrador logra visualizar los integradores.
@@ -28,17 +28,17 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-|1. El administrador presiona el botón de "integrador" del menu lateral.
-|2. El sistema le muestra al administrador la lista de todos los integradores y un grupo de botones con los canales de envío.
-|3. El caso de uso termina.
+*1. El administrador presiona el botón de "integrador" del menu lateral.
+*2. El sistema le muestra al administrador la lista de todos los integradores y un grupo de botones con los canales de envío.
+*3. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-|2.1. El administrador escoge ver todos los integradores del sistema.
-||2.1.1 El sistema muestra la lista de todos los integradores.
-|2.2. El administrador escoge ver los integradores del sistema de un canal en específico.
-|2.2.1 El sistema muestra la lista de los integradores para ese canal en particular.
+*2.1. El administrador escoge ver todos los integradores del sistema.
+**2.1.1 El sistema muestra la lista de todos los integradores.
+*2.2. El administrador escoge ver los integradores del sistema de un canal en específico.
+**2.2.1 El sistema muestra la lista de los integradores para ese canal en particular.
 |-
 |-
 
@@ -55,7 +55,7 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-|1. El administrador esta logueado en el sistema.
+*1. El administrador esta logueado en el sistema.
 |-
 !Condición Final del Éxito
 |El administrador logra visualizar los canales.
@@ -72,9 +72,9 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-|1. El administrador presiona el botón "canal" del menu lateral.
-|2. El sistema despliega una lista de todos los canales de envío.
-|3. El caso de uso termina.
+*1. El administrador presiona el botón "canal" del menu lateral.
+*2. El sistema despliega una lista de todos los canales de envío.
+*3. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -95,8 +95,8 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1. El administrador esta logueado en el sistema.
-2. El integrador esta habilitado.
+*1. El administrador esta logueado en el sistema.
+*2. El integrador esta habilitado.
 |-
 !Condición Final del Éxito
 |El sistema logra inhabilitar el integrador.
@@ -113,9 +113,9 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1. El administrador presiona el botón “inhabilitar” dentro de la carta del integrador.
-2. El sistema inhabilita el integrador.
-3. El caso de uso termina.
+*1. El administrador presiona el botón “inhabilitar” dentro de la carta del integrador.
+*2. El sistema inhabilita el integrador.
+*3. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -136,8 +136,8 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1. El administrador esta logueado en el sistema.
-2. El integrador esta inhabilitado.
+*1. El administrador esta logueado en el sistema.
+*2. El integrador esta inhabilitado.
 |-
 !Condición Final del Éxito
 |El sistema logra habilitar el integrador.
@@ -154,9 +154,10 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1. El administrador presiona el botón “habilitar” dentro de la carta del integrador.
-2. El sistema habilita el integrador.
-3. El caso de uso termina.|-
+*1. El administrador presiona el botón “habilitar” dentro de la carta del integrador.
+*2. El sistema habilita el integrador.
+*3. El caso de uso termina.
+|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
