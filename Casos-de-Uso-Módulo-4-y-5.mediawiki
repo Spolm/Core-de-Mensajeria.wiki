@@ -1,12 +1,12 @@
-=='''Modulo 4: Módulo para la gestión de integradores y canales.'''==
+=='''Modulo 4 y 5: Módulo para la gestión de integradores y canales.'''==
 
-==='''CU_M4_01: Ver Integradores'''===
+==='''CU_M4_5_01: Ver Integradores'''===
 {| 
 !Caso de uso
 |Visualizar Integradores
 |- 
 !Código
-|CU_M4_01
+|CU_M4_5_01
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -45,13 +45,13 @@
 
 |}
 
-==='''CU_M4_02: Ver Canales'''===
+==='''CU_M4_5_02: Ver Canales'''===
 {| 
 !Caso de uso
 |Visualizar Integradores
 |- 
 !Código
-|CU_M4_02
+|CU_M4_5_02
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -84,13 +84,13 @@ EN CONSTRUCCION PARA LA ENTREGA 2
 
 |}
 
-==='''CU_M4_03: Inhabilitar Integrador'''===
+==='''CU_M4_5_03: Inhabilitar Integrador'''===
 {| 
 !Caso de uso
 |Visualizar Integradores
 |- 
 !Código
-|CU_M4_03
+|CU_M4_5_03
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -124,13 +124,13 @@ EN CONSTRUCCION PARA LA ENTREGA 2
 
 |}
 
-==='''CU_M4_04: habilitar Integrador'''===
+==='''CU_M4_5_04: habilitar Integrador'''===
 {| 
 !Caso de uso
 |Visualizar Integradores
 |- 
 !Código
-|CU_M4_04
+|CU_M4_5_04
 |- 
 !colspan="2"|Precondiciones
 |-
