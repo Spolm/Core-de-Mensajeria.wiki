@@ -259,7 +259,7 @@
 *Usuario Consultor.
 |-
 !Disparador
-|Presionar botón "Consulat".
+|Presionar botón "Consular".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -322,7 +322,7 @@
 
 |}
 
-==='''CU_M09_07: Consultar Estadísticas: Número de campañas'''===
+==='''CU_M09_08: Consultar Estadísticas: Número de campañas'''===
 {| 
 !Caso de uso
 |Consultar Estadísticas: Número de compañas
@@ -367,7 +367,7 @@
 
 |}
 
-==='''CU_M09_07: Consultar Estadísticas: Número de canales'''===
+==='''CU_M09_09: Consultar Estadísticas: Número de canales'''===
 {| 
 !Caso de uso
 |Consultar Estadísticas: Número de canales
@@ -412,13 +412,13 @@
 
 |}
 
-==='''CU_M09_07: Consultar Estadísticas: Número de integradores'''===
+==='''CU_M09_10: Consultar Estadísticas: Número de integradores'''===
 {| 
 !Caso de uso
 |Consultar Estadísticas: Número de integradores
 |- 
 !Código
-|CU_M09_07
+|CU_M09_08
 |- 
 !colspan="2"|Precondiciones
 |-
