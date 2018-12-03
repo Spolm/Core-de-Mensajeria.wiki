@@ -77,7 +77,7 @@
 *2. El sistema solicita por pantalla el correo electronico.
 *3. El usuario ingresa su correo y presiona "Recuperar contraseña".
 *4. El sistema valida el correo y envia un correo con el código de validación.
-*5. El caso de uso termina.
+*5. Se pasa al caso de uso Cambiar clave.
 |-
 !colspan="2"|Extensiones
 |-
