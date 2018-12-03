@@ -37,15 +37,14 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*3.1. El usuario no ingresa ningun valor en alguno de los campos. Se revierte la acción y se envía un mensaje.
 *4.1. El sistema determina que el usuario esta bloqueado. El sistema revierte la acción y notifica al usuario.
-*4.2. El sistema determina que las credenciales son incorrectas. El sistema revierte la acción y notifica al usuario.
+*4.2. El sistema determina que las credenciales son incorrectas o estan vacias. El sistema revierte la acción y notifica al usuario.
 |-
 |-
 
 |}
 
-==='''CU_M1_01: Recuperar clave'''===
+==='''CU_M1_02: Recuperar clave'''===
 {| 
 !Caso de uso
 |Recuperar clave
@@ -82,8 +81,53 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*3.1. El usuario no ingresa ningun valor en el campo. Se revierte la acción y se envía un mensaje.
-*4.1. El sistema determina que el correo no existe. El sistema revierte la acción y notifica al usuario.
+*3.1. El usuario presiona "Cancelar". Finaliza el caso de uso.
+*4.1. El sistema determina que el correo esta vacio o no existe. El sistema revierte la acción y notifica al usuario.
+|-
+|-
+
+|}
+
+==='''CU_M1_03: Cambiar clave'''===
+{| 
+!Caso de uso
+|Cambiar clave
+|- 
+!Código
+|CU_M1_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario solicito su clave.
+|-
+!Condición Final del Éxito
+|El sistema cambia la clave del usuario.
+|-
+!Condición Final de Fallo
+|La clave del usuario no es cambiada.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|El usuario presiona "Recuperar contraseña".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario ingresa en la pantalla de cambio de clave.
+*2. El sistema solicita por pantalla el correo electronico, el codigo de valicación y la nueva clave.
+*3. El usuario los datos y presiona "Verificar".
+*4. El sistema valida los datos y cambia la clave.
+*5. Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El usuario presiona "Cancelar". Finaliza el caso de uso.
+*4.1. El sistema determina que los datos estan vacios o son incorrectos. El sistema revierte la acción y notifica al usuario.
+
 |-
 |-
 
