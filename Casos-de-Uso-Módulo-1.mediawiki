@@ -37,9 +37,53 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*3.1. Si el usuario no ingresa ningun valor en alguno de los campos. Se revierte la acción y se envía un mensaje.
-*3.2. Si el usuario excede los intentos permitidos de acceso mediante la contraseña. Se pasa al caso de uso: Bloqueo de usuario.
-*4.1. El sistema determina que las credenciales son incorrectas. El sistema revierte la acción y notifica al usuario.
+*3.1. El usuario no ingresa ningun valor en alguno de los campos. Se revierte la acción y se envía un mensaje.
+*4.1. El sistema determina que el usuario esta bloqueado. El sistema revierte la acción y notifica al usuario.
+*4.2. El sistema determina que las credenciales son incorrectas. El sistema revierte la acción y notifica al usuario.
+|-
+|-
+
+|}
+
+==='''CU_M1_01: Recuperar clave'''===
+{| 
+!Caso de uso
+|Recuperar clave
+|- 
+!Código
+|CU_M1_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario no se ha logueado en el sistema.
+|-
+!Condición Final del Éxito
+|El sistema envia un correo al usuario con el código para cambiar su clave.
+|-
+!Condición Final de Fallo
+|El usuario no recibe ningun correo.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|EL usuario presiona "Olvidé mi contraseña".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario ingresa en la pantalla de recuperación de clave.
+*2. El sistema solicita por pantalla el correo electronico.
+*3. El usuario ingresa su correo y presiona "Recuperar contraseña".
+*4. El sistema valida el correo y envia un correo con el código de validación.
+*5. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El usuario no ingresa ningun valor en el campo. Se revierte la acción y se envía un mensaje.
+*4.1. El sistema determina que el correo no existe. El sistema revierte la acción y notifica al usuario.
 |-
 |-
 
