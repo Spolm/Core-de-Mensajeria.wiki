@@ -40,7 +40,7 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*2.1 el usuario no presiona el botón el caso de uso termina
+*1.1 el usuario no presiona el botón el caso de uso termina
 |-
 |-
 
@@ -52,7 +52,7 @@
 |Consulta de estadística:Cantidad de mensajes por Campaña
 |- 
 !Código
-|CU_M09_01
+|CU_M09_02
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -85,7 +85,7 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*2.1 el usuario no presiona el botón el caso de uso termina
+*1.1 el usuario no presiona el botón el caso de uso termina
 |-
 |-
 
@@ -98,7 +98,7 @@
 |Consulta de estadística:Cantidad de mensajes por Canal
 |- 
 !Código
-|CU_M09_01
+|CU_M09_03
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -131,7 +131,56 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*2.1 el usuario no presiona el botón el caso de uso termina
+*1.1 el usuario no presiona el botón el caso de uso termina
+|-
+|-
+
+|}
+
+
+
+==='''CU_M09_04: Cambiar tipo de gráfica'''===
+{| 
+!Caso de uso
+|Cambiar tipo de gráfica
+|- 
+!Código
+|CU_M09_04
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión en el sistema.
+*2. El usuario debe ser administrador.
+*3. El usuario debe ser consultor.
+|-
+!Condición Final del Éxito
+|El usuario puede cambiar el tipo de gráfica.
+|-
+!Condición Final de Fallo
+|El usuario no puede cambiar el tipo de gráfica.
+|-
+!Actor Primario
+|*Usuario Administrador.
+*Usuario Consultor.
+|-
+!Disparador
+|Presionar dropdown "tipo de gráfica".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario le da click al dropdown "tipo de gráfica". 
+*2. El sistema desplega una lista con los tipos de gráfica disponibles.
+*3. El usuario selecciona el tipo de gráfica que desea.
+*4. El sistema cambia el tipo de gráfica de las estadísticas mostradas en pantalla.
+*5. El caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1 el usuario no le da click al dropdown.
+*3.1 el usuario no selecciona no selecciona ninguna opción entonces el tipo de gráfica no cambia.
 |-
 |-
 
