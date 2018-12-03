@@ -83,3 +83,48 @@
 |-
 
 |}
+
+==='''CU_M10_03: Crear Usuario'''===
+{| 
+!Caso de uso
+|Crear Usuario
+|- 
+!Código
+|CU_M10_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+*2. El usuario debe tener un rol de "superusuario" o de "administrador"
+|-
+!Condición Final del Éxito
+|El usuario crea un nuevo usuario con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no pudo crear un nuevo usuario.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|e presiona la opción del menú “Crear usuario”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario entra a la sección para crear un nuevo usuario.
+*2. El sistema muestra los campos necesarios a llenar.
+*3. El usuario modifica los datos del usuario a crear.
+*4. El usuario presiona el botón "Crear usuario"
+*5. El sistema muestra el mensaje de “Usuario creado”
+*6. El sistema recarga la pagina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. Si el usuario introduce caracteres y/o formatos inválidos en los campos se muestra un mensaje de error y no se guardan los cambios.
+|-
+|-
+
+|}
