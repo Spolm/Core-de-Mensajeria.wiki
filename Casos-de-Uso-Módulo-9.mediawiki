@@ -1,9 +1,9 @@
 =='''Modulo 9: Módulo para la consulta del histórico y estadísticas.'''==
 
-==='''CU_M09_01: Consulta de estadísticas: Cantidad de mensajes por Compañía'''===
+==='''CU_M09_01: Consultar estadísticas: Cantidad de mensajes por Compañía'''===
 {| 
 !Caso de uso
-|Consulta de estadística:Cantidad de mensajes por Compañía
+|Consultar estadística:Cantidad de mensajes por Compañía
 |- 
 !Código
 |CU_M09_01
@@ -46,10 +46,10 @@
 
 |}
 
-==='''CU_M09_02: Consulta de estadísticas: Cantidad de mensajes por Campaña'''===
+==='''CU_M09_02: Consultar estadísticas: Cantidad de mensajes por Campaña'''===
 {| 
 !Caso de uso
-|Consulta de estadística:Cantidad de mensajes por Campaña
+|Consultar estadísticas:Cantidad de mensajes por Campaña
 |- 
 !Código
 |CU_M09_02
@@ -92,10 +92,10 @@
 |}
 
 
-==='''CU_M09_03: Consulta de estadísticas: Cantidad de mensajes por Canal'''===
+==='''CU_M09_03: Consultar estadísticas: Cantidad de mensajes por Canal'''===
 {| 
 !Caso de uso
-|Consulta de estadística:Cantidad de mensajes por Canal
+|Consultar estadísticas:Cantidad de mensajes por Canal
 |- 
 !Código
 |CU_M09_03
@@ -139,10 +139,10 @@
 
 
 
-==='''CU_M09_04: Consulta de estadísticas: Cantidad de mensajes por Integrador'''===
+==='''CU_M09_04: Consultar estadísticas: Cantidad de mensajes por Integrador'''===
 {| 
 !Caso de uso
-|Consulta de estadística:Cantidad de mensajes por Integrador
+|Consultar estadísticas:Cantidad de mensajes por Integrador
 |- 
 !Código
 |CU_M09_04
