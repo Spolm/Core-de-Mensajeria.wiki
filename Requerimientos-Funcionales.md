@@ -46,6 +46,10 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | CM_RF_09_04 | El sistema permitirá mostrar estadísticas de los integradores. | Alta | 
 | CM_RF_09_05 | El sistema permitirá cambiar el tipo de gráfica en el que se muestran las estadísticas. | Media | 
 | CM_RF_09_06 | El sistema permitirá filtrar estadísticas por tiempo | Alta | 
+| CM_RF_09_07 | El sistema permitirá mostrar el número de compañías | Media| 
+| CM_RF_09_08 | El sistema permitirá mostrar el número de campañas | Media | 
+| CM_RF_09_09 | El sistema permitirá mostrar el número de canales | Media | 
+| CM_RF_09_010 | El sistema permitirá mostrar el número de integradores | Media | 
 
 
 
