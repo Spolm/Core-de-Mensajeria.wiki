@@ -128,3 +128,48 @@
 |-
 
 |}
+
+==='''CU_M10_04: Modificar Usuario'''===
+{| 
+!Caso de uso
+|Modificar Usuario
+|- 
+!Código
+|CU_M10_04
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+*2. El usuario debe tener un rol de "superusuario" o de "administrador"
+|-
+!Condición Final del Éxito
+|El usuario modifica un usuario con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no pudo modificar el usuario.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|e presiona el botón de “Crear usuario" del menú de la izquierda.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario entra a la ventana de creación de usuario.
+*2. El usuario selecciona el botón de "Editar" del usuario que desea modificar de la lista.
+*3. El usuario modifica los datos del usuario seleccionado.
+*4. El usuario presiona el botón "Guardar"
+*5. El sistema muestra el mensaje de exito
+*6. El sistema redirecciona a la ventana de creación de usuario
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. Si el usuario introduce caracteres y/o formatos inválidos en los campos se muestra un mensaje de error y no se guardan los cambios.
+|-
+|-
+
+|}
