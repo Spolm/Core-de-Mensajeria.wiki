@@ -128,31 +128,43 @@
 |Usuario administrador, usuario creador.
 |-
 ! Disparadores
-|texto
+| El usuario presiona el botón “crear plantilla”.
 |-
 ! colspan="2"|Escenario Principal de Éxito
 |-
 | colspan="2"|
-*1. El usuario da click en el botón "Crear plantilla"
-*2. El usuario selecciona la compañía a la que desea crear plantilla.
-*3. El sistema carga los datos de los parámetros, canales, integradores y campañas correspondientes al usuario y a la compañía seleccionada.
-*4. El sistema despliega el formulario al usuario.
-*5. El usuario llena el formulario llenando el campo de mensaje y seleccionando la campaña, canal e integrador deseados.
-*6. El usuario da click sobre el botón “crear”.
-*7. El sistema registra la plantilla dentro de la base de datos con un estatus por defecto de “No aprobada”.
-*8. El usuario creo satisfactoriamente la plantilla.
-*9. El caso de uso termina.
+*1. El usuario presiona el botón “crear plantilla”.
+*2. El usuario selecciona la compañía a la cual desea crear una plantilla.
+*3. El sistema despliega una pantalla de creación de plantilla.
+*4. El usuario selecciona la campaña a la cual estará asociada la plantilla.
+*5. El usuario selecciona el origen de los datos que está asociado a la campaña seleccionada. Donde puede ser por origen de aplicación o puede ser origen de archivo.
+*6. El usuario crea los parámetros para la plantilla e ingresa el mensaje con los parámetros en orden.
+*7. El usuario crea la planificación que debe cumplir la plantilla especificando fecha inicio, fecha fin, hora inicio y hora fin de envío.
+*8. El usuario selecciona el canal o los canales para el envío. Luego selecciona 1 integrador por canal.
+*9. El sistema verifica que la información introducida sea correcta (de los pasos 6 y 7).
+*10. El usuario presiona el botón “aceptar”.
+*11. El sistema genera automáticamente un número de plantilla por el cual se identificará dicha plantilla y la almacena.
+	*11.a. Si es creada por un creador, se almacena con estado “sin aprobar”.
+	*11.b. Si es creada por un administrador, se almacena con estado “aprobada”.
+*12. El sistema despliega una ventana confirmando al usuario que se ha creado y almacenado la plantilla correctamente.
+*13. El usuario crea satisfactoriamente la plantilla.
+*14. El sistema muestra en pantalla la página de inicio del usuario. Termina el caso de uso.
+
 |-
 ! colspan="2"|Extensiones
 |-
 |colspan="2"|
-*2.1. El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
-*4.1. El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
-*5.1. El usuario selecciona un parámetro y este es insertado dentro del mensaje: el usuario vuelve al paso 5.
-*5.1.1 El usuario decide insertar un nuevo parámetro: el usuario vuelve al paso 5.1.
-*5.2 El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
-*6.1. El usuario decide no crear una plantilla y regresa a la pagina anterior u a otra ventana de la pagina: El caso de uso termina.
-*8.1. El sistema no consigue registrar la plantilla dentro de la base de datos: El caso de uso termina.
+*4.1. No está en el sistema la campaña : El usuario sigue a la extensión 10.1.
+*5.1. No está en el sistema el origen de los datos de la campaña seleccionada : El usuario sigue a la extensión 10.1
+*6.1 : El usuario selecciona parámetros que fueron creados anteriormente e ingresa el mensaje con los parámetros : El usuario sigue al paso 7.
+*8.1 : No está en el sistema el canal o el integrador requerido : El usuario sigue a la extensión 10.1.
+* 9.1 : La información es incorrecta :
+	*9.1.1 : Se muestra mensaje de error en paso 6, se regresa al paso 6.
+	*9.1.1 : Se muestra mensaje de error en paso 7, se regresa al paso 7.
+*10.1 : El usuario presiona el botón cancelar : El sistema sigue a la extensión 12.1.
+*11.1 : El sistema no almacenada nada : El sistema sigue a la extensión 12.1.
+*12.1 : El sistema despliega una ventana confirmando al usuario que no se ha creado ni almacenado la plantilla : El caso de uso termina.
+
 |-
 |-
 
