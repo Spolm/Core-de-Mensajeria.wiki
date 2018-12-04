@@ -108,7 +108,7 @@
 |Crear plantilla
 |- 
 !Código
-|CU_M7_01
+|CU_M7_03
 |- 
 ! colspan="2"|Pre-condiciones
 |-
@@ -144,8 +144,8 @@
 *9. El sistema verifica que la información introducida sea correcta (de los pasos 6 y 7).
 *10. El usuario presiona el botón “aceptar”.
 *11. El sistema genera automáticamente un número de plantilla por el cual se identificará dicha plantilla y la almacena.
-	*11.a. Si es creada por un creador, se almacena con estado “sin aprobar”.
-	*11.b. Si es creada por un administrador, se almacena con estado “aprobada”.
+*11.a. Si es creada por un creador, se almacena con estado “sin aprobar”.
+*11.b. Si es creada por un administrador, se almacena con estado “aprobada”.
 *12. El sistema despliega una ventana confirmando al usuario que se ha creado y almacenado la plantilla correctamente.
 *13. El usuario crea satisfactoriamente la plantilla.
 *14. El sistema muestra en pantalla la página de inicio del usuario. Termina el caso de uso.
@@ -156,14 +156,74 @@
 |colspan="2"|
 *4.1. No está en el sistema la campaña : El usuario sigue a la extensión 10.1.
 *5.1. No está en el sistema el origen de los datos de la campaña seleccionada : El usuario sigue a la extensión 10.1
-*6.1 : El usuario selecciona parámetros que fueron creados anteriormente e ingresa el mensaje con los parámetros : El usuario sigue al paso 7.
-*8.1 : No está en el sistema el canal o el integrador requerido : El usuario sigue a la extensión 10.1.
-* 9.1 : La información es incorrecta :
-	*9.1.1 : Se muestra mensaje de error en paso 6, se regresa al paso 6.
-	*9.1.1 : Se muestra mensaje de error en paso 7, se regresa al paso 7.
-*10.1 : El usuario presiona el botón cancelar : El sistema sigue a la extensión 12.1.
-*11.1 : El sistema no almacenada nada : El sistema sigue a la extensión 12.1.
-*12.1 : El sistema despliega una ventana confirmando al usuario que no se ha creado ni almacenado la plantilla : El caso de uso termina.
+*6.1. El usuario selecciona parámetros que fueron creados anteriormente e ingresa el mensaje con los parámetros : El usuario sigue al paso 7.
+*8.1. No está en el sistema el canal o el integrador requerido : El usuario sigue a la extensión 10.1.
+*9.1. La información es incorrecta :
+*9.1.1. Se muestra mensaje de error en paso 6, se regresa al paso 6.
+*9.1.1. Se muestra mensaje de error en paso 7, se regresa al paso 7.
+*10.1. El usuario presiona el botón cancelar : El sistema sigue a la extensión 12.1.
+*11.1. El sistema no almacenada nada : El sistema sigue a la extensión 12.1.
+*12.1. El sistema despliega una ventana confirmando al usuario que no se ha creado ni almacenado la plantilla : El caso de uso termina.
+
+|-
+|-
+
+|}
+
+==='''CU_M7_04: Modificar plantilla'''===
+{| 
+!Caso de uso
+|Modificar plantilla
+|- 
+!Código
+|CU_M7_04
+|- 
+! colspan="2"|Pre-condiciones
+|-
+| colspan="2"|
+*1. El usuario debe estar registrado en el sistema como administrador o creador.
+*2. El usuario debe ingresar (login) al sistema.
+*3. Estar en la pantalla de consultar plantillas.
+
+|-
+! Condición Final del Éxito
+|El usuario modifica satisfactoriamente la plantilla.
+|-
+! Condición Final de Fallo
+| El usuario no puede modificar la plantilla.
+|-
+! Actor Primario
+|Usuario administrador, usuario creador.
+|-
+! Disparadores
+| El usuario presiona el botón “modificar plantilla”.
+|-
+! colspan="2"|Escenario Principal de Éxito
+|-
+| colspan="2"|
+*1. : El usuario presiona el botón “modificar plantilla”.
+*2 El sistema utiliza el CU_M7_01: Consultar plantilla.
+*3 El usuario busca y selecciona una plantilla “no aprobado” que desea modificar. Los creadores solo pueden modificar las plantillas que crearon.
+*4 El sistema despliega una ventana con con información de la plantilla.
+*5 El usuario revisa la información de la plantilla y modifica lo que desee.
+*6 El sistema cambia la información de la plantilla.
+*7 El sistema despliega una ventana  confirmando al usuario que se ha modificado y almacenado la nueva información de la plantilla correctamente.
+*8 El usuario modifica satisfactoriamente la plantilla.
+*9 Si el usuario desea modificar otra plantilla, retorna al paso 3.
+*10 Termina el caso de uso.
+
+
+|-
+! colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. No está en el sistema la plantilla a modificar : El caso de uso termina.
+*3.2. La plantilla está aprobada y no se puede modificar : El caso de uso termina.
+*5.1. La plantilla no necesita cambios y el usuario no modifica la información : El usuario sigue al paso 3 o el caso de uso termina.
+*5.2. El usuario seleccionó la plantilla incorrecta : El usuario sigue al paso 3 o el caso de uso termina.
+*6.1. El sistema no cambia la información de la plantilla : El caso de uso termina.
+*9.1. El usuario no desea modificar otra plantilla : El caso de uso termina.
+
 
 |-
 |-
