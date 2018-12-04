@@ -229,3 +229,56 @@
 |-
 
 |}
+
+==='''CU_M7_05: Consultar plantilla a detalle'''===
+{| 
+!Caso de uso
+|Consultar plantilla a detalle
+|- 
+!Código
+|CU_M7_05
+|- 
+! colspan="2"|Pre-condiciones
+|-
+| colspan="2"|
+*1. El usuario debe estar registrado en el sistema como administrador, creador o aprobador.
+*2. El usuario debe ingresar (login) al sistema.
+*3. Estar en la pantalla de consultar plantillas.
+
+|-
+! Condición Final del Éxito
+|l usuario consulta satisfactoriamente la plantilla.
+
+|-
+! Condición Final de Fallo
+|El usuario no puede consultar la plantilla.
+|-
+! Actor Primario
+|Usuario administrador, usuario creador y usuario aprobador.
+|-
+! Disparadores
+| El usuario creador o administrador presiona el botón “detalles”. En el caso del usuario aprobador o administrador, cuando presiona botón “detalles” siendo la misma pantalla de consulta pero con la opción de aprobar las plantillas.
+|-
+! colspan="2"|Escenario Principal de Éxito
+|-
+| colspan="2"|
+*1. El usuario presiona el botón “detalles”
+*2. El sistema despliega una pantalla con todas los todos los detalles de la plantilla.
+*3. El usuario consulta toda la información deseada.
+*4. El administrador o aprobador puede aprobar la plantilla haciendo doble click sobre el estado “No aprobado”.
+*5. El usuario consulta satisfactoriamente la plantilla.
+*6. Termina el caso de uso.
+
+|-
+! colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El sistema no despliega la pantalla con la plantilla : El caso de uso termina.
+*4.1. El administrador o aprobador no aprueban la plantilla : El caso de uso termina.
+*4.2. La plantilla ya está probada : El caso de uso termina.
+
+
+|-
+|-
+
+|}
