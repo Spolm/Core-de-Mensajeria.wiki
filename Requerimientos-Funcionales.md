@@ -37,3 +37,19 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | --- | --- | --- |
 | CM_RF_06_01 | El sistema permitirá visualizar todos las aplicaciones registradas. | Alta |
 
+## Módulo 9
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CM_RF_09_01 | El sistema permitirá mostrar estadísticas de las compañías. | Alta | 
+| CM_RF_09_02 | El sistema permitirá mostrar estadísticas de las campañas. | Alta | 
+| CM_RF_09_03 | El sistema permitirá mostrar estadísticas de los canales. | Alta | 
+| CM_RF_09_04 | El sistema permitirá mostrar estadísticas de los integradores. | Alta | 
+| CM_RF_09_05 | El sistema permitirá cambiar el tipo de gráfica en el que se muestran las estadísticas. | Media | 
+| CM_RF_09_06 | El sistema permitirá filtrar estadísticas por tiempo | Alta | 
+
+
+
+
+
+
+
