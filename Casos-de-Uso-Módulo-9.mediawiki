@@ -277,13 +277,13 @@
 
 |}
 
-==='''CU_M09_11: Consultar estadísticas: Filtrar las gráficas consultadas'''===
+==='''CU_M09_7: Consultar estadísticas: Filtrar las gráficas consultadas'''===
 {| 
 !Caso de uso
 |Consultar estadística:Filtrar las gráficas consultadas
 |- 
 !Código
-|CU_M09_011
+|CU_M09_07
 |- 
 !colspan="2"|Precondiciones
 |-
