@@ -499,16 +499,16 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*1.1 el usuario no presiona el botón, el caso de uso termina.
-*2.1 el usuario no presiona sobre ningún dropdown, el caso de uso termina.
-*4.1 el usuario no selecciona ninguna de las opciones, ir a paso 3.
+*1.1. el usuario no presiona el botón, el caso de uso termina.
+*2.1. el usuario no presiona sobre ningún dropdown, el caso de uso termina.
+*4.1. el usuario no selecciona ninguna de las opciones, ir a paso 3.
 *4.2. El usuario presiona sobre un dropdown con opciones previamente seleccionadas.
 *4.2.2. El usuario des selecciona sobre alguna de sus opciones previamente marcada.
 *4.3. El usuario desea seleccionar un nuevo filtro, ir al paso 3 o 4.3.
 *4.4. El usuario presiona sobre el boton "Mas filtros".
 *4.4.1. El usuario presiona sobre la nueva seleccion de dropdowns para filtrar.
-*4.4.2 El usuario selecciona sobre las opciones disponibles.
-*4.4.2 El usuario desea seleccionar un nuevo filtro, ir al paso 3 o 4.3.
+*4.4.2. El usuario selecciona sobre las opciones disponibles.
+*4.4.2. El usuario desea seleccionar un nuevo filtro, ir al paso 3 o 4.3.
 |-
 |-
 
