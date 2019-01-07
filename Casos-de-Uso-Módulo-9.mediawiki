@@ -457,13 +457,13 @@
 
 |}
 
-==='''CU_M09_11: Consultar estadísticas: Cambiar tipo de grafica'''===
+==='''CU_M09_11: Consultar estadísticas: Filtrar las gráficas consultadas'''===
 {| 
 !Caso de uso
-|Consultar estadística:Cambiar tipo de gráfica
+|Consultar estadística:Filtrar las gráficas consultadas
 |- 
 !Código
-|CU_M09_01
+|CU_M09_011
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -473,34 +473,42 @@
 *3. El usuario debe ser consultor.
 |-
 !Condición Final del Éxito
-|El usuario pudo cambiar el tipo de gráfica.
+|El usuario pudo filtrar las gráficas.
 |-
 !Condición Final de Fallo
-|El usuario no pudo cambiar el tipo de gráfica.
+|El usuario no pudo filtrar las gráficas.
 |-
 !Actor Primario
 |*Usuario Administrador.
 *Usuario Consultor.
 |-
 !Disparador
-|Presionar en el combobox "Tipo de gráfica" y seleccionar alguna de las opciones.
+|Presionar el boton "Consultar".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 *1. El usuario presiona el botón "Estadísticas" en el sidebar.
 *2. El sistema muestra la ventana de "Estadísticas".
-*3. El usuario presiona el combobox "Tipo de gráfica"
-*4. El usuario selecciona alguna de las opciones disponibles.
-*5. El sistema actualiza la gráfica a la seleccionada. 
-*6. EL caso de uso termina.
+*3. El usuario presiona sobre alguno de los dropdown disponibles, Compañia, Campaña, Canal.
+*4. El usuario selecciona sobre las opciones disponibles.
+*5. El usuario presiona sobre el boton "Consultar". 
+*6. El sistema actualiza las graficas.
+*7. EL caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 *1.1 el usuario no presiona el botón, el caso de uso termina.
-*2.1 el usuario no presiona sobre el combox, el caso de uso termina.
-*4.1 el usuario no selecciona ninguna de las opciones.
+*2.1 el usuario no presiona sobre ningún dropdown, el caso de uso termina.
+*4.1 el usuario no selecciona ninguna de las opciones, ir a paso 3.
+*4.2. El usuario presiona sobre un dropdown con opciones previamente seleccionadas.
+*4.2.2. El usuario des selecciona sobre alguna de sus opciones previamente marcada.
+*4.3. El usuario desea seleccionar un nuevo filtro, ir al paso 3 o 4.3.
+*4.4. El usuario presiona sobre el boton "Mas filtros".
+*4.4.1. El usuario presiona sobre la nueva seleccion de dropdowns para filtrar.
+*4.4.2 El usuario selecciona sobre las opciones disponibles.
+*4.4.2 El usuario desea seleccionar un nuevo filtro, ir al paso 3 o 4.3.
 |-
 |-
 
