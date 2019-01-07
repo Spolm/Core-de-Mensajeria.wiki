@@ -184,106 +184,13 @@
 
 |}
 
-
-==='''CU_M09_05: Cambiar tipo de gráfica en cada estadística'''===
-{| 
-!Caso de uso
-|Cambiar tipo de gráfica
-|- 
-!Código
-|CU_M09_05
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-*1. El usuario debe haber iniciado sesión en el sistema.
-*2. El usuario debe ser administrador.
-*3. El usuario debe ser consultor.
-|-
-!Condición Final del Éxito
-|El usuario puede cambiar el tipo de gráfica en cada estadística.
-|-
-!Condición Final de Fallo
-|El usuario no puede cambiar el tipo de gráfica.
-|-
-!Actor Primario
-|*Usuario Administrador.
-*Usuario Consultor.
-|-
-!Disparador
-|Presionar dropdown "tipo de gráfica" en cualquier estadística.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-*1. El usuario le da click al dropdown "tipo de gráfica". 
-*2. El sistema desplega una lista con los tipos de gráfica disponibles.
-*3. El usuario selecciona el tipo de gráfica que desea.
-*4. El sistema cambia el tipo de gráfica de la estadística mostrada en pantalla.
-*5. El caso de uso termina
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-*1.1 el usuario no le da click al dropdown.
-*3.1 el usuario no selecciona no selecciona ninguna opción entonces el tipo de gráfica no cambia.
-|-
-|-
-
-|}
-
-
-==='''CU_M09_06: Actualizar estadísticas'''===
-{| 
-!Caso de uso
-|Cambiar tipo de gráfica
-|- 
-!Código
-|CU_M09_06
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-*1. El usuario debe haber iniciado sesión en el sistema.
-*2. El usuario debe ser administrador.
-*3. El usuario debe ser consultor.
-|-
-!Condición Final del Éxito
-|El usuario puede actualizar las estadísticas.
-|-
-!Condición Final de Fallo
-|El usuario no puede actualizar las estadísticas.
-|-
-!Actor Primario
-|*Usuario Administrador.
-*Usuario Consultor.
-|-
-!Disparador
-|Presionar botón "Consular".
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-*1. El usuario presiona botón "Actualizar" 
-*2. El sistema actualiza la información de las estadísticas y refresca las gráficas.
-*3. El caso de uso termina
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-*1.1 el usuario no presiona el botón entonces las estadísticas no se actualizan, el caso de uso termina.
-|-
-|-
-
-|}
-
-==='''CU_M09_07: Consultar estadísticas: Filtrar las gráficas consultadas'''===
+==='''CU_M09_05: Consultar estadísticas: Filtrar las gráficas consultadas'''===
 {| 
 !Caso de uso
 |Consultar estadística:Filtrar las gráficas consultadas
 |- 
 !Código
-|CU_M09_07
+|CU_M09_05
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -329,6 +236,98 @@
 *4.4.1. El usuario presiona sobre la nueva seleccion de dropdowns para filtrar.
 *4.4.2. El usuario selecciona sobre las opciones disponibles.
 *4.4.2. El usuario desea seleccionar un nuevo filtro, ir al paso 3 o 4.3.
+|-
+|-
+
+|}
+
+==='''CU_M09_06: Cambiar tipo de gráfica en cada estadística'''===
+{| 
+!Caso de uso
+|Cambiar tipo de gráfica
+|- 
+!Código
+|CU_M09_06
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión en el sistema.
+*2. El usuario debe ser administrador.
+*3. El usuario debe ser consultor.
+|-
+!Condición Final del Éxito
+|El usuario puede cambiar el tipo de gráfica en cada estadística.
+|-
+!Condición Final de Fallo
+|El usuario no puede cambiar el tipo de gráfica.
+|-
+!Actor Primario
+|*Usuario Administrador.
+*Usuario Consultor.
+|-
+!Disparador
+|Presionar dropdown "tipo de gráfica" en cualquier estadística.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario le da click al dropdown "tipo de gráfica". 
+*2. El sistema desplega una lista con los tipos de gráfica disponibles.
+*3. El usuario selecciona el tipo de gráfica que desea.
+*4. El sistema cambia el tipo de gráfica de la estadística mostrada en pantalla.
+*5. El caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1 el usuario no le da click al dropdown.
+*3.1 el usuario no selecciona no selecciona ninguna opción entonces el tipo de gráfica no cambia.
+|-
+|-
+
+|}
+
+
+==='''CU_M09_07: Actualizar estadísticas'''===
+{| 
+!Caso de uso
+|Cambiar tipo de gráfica
+|- 
+!Código
+|CU_M09_07
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión en el sistema.
+*2. El usuario debe ser administrador.
+*3. El usuario debe ser consultor.
+|-
+!Condición Final del Éxito
+|El usuario puede actualizar las estadísticas.
+|-
+!Condición Final de Fallo
+|El usuario no puede actualizar las estadísticas.
+|-
+!Actor Primario
+|*Usuario Administrador.
+*Usuario Consultor.
+|-
+!Disparador
+|Presionar botón "Consular".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona botón "Actualizar" 
+*2. El sistema actualiza la información de las estadísticas y refresca las gráficas.
+*3. El caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1 el usuario no presiona el botón entonces las estadísticas no se actualizan, el caso de uso termina.
 |-
 |-
 
