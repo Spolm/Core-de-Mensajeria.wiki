@@ -277,51 +277,6 @@
 
 |}
 
-==='''CU_M09_10: Consultar Estadísticas: Número de integradores'''===
-{| 
-!Caso de uso
-|Consultar Estadísticas: Número de integradores
-|- 
-!Código
-|CU_M09_08
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-*1. El usuario debe haber iniciado sesión en el sistema.
-*2. El usuario debe ser administrador.
-*3. El usuario debe ser consultor.
-|-
-!Condición Final del Éxito
-|El usuario puede consultar el número de integradores.
-|-
-!Condición Final de Fallo
-|El usuario no puede consultar el número de integradores.
-|-
-!Actor Primario
-|*Usuario Administrador.
-*Usuario Consultor.
-|-
-!Disparador
-|Presionar botón “Estadísticas”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-*1. El usuario presiona botón "Estadísticas" en el sidebar 
-*2. El sistema muestra la ventana de "Estadísticas".
-*3. El sistema muestra la estadística seleccionada con una gráfica. 
-*4. EL caso de uso termina
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-*1.1 El usuario no presiona el botón entonces las estadísticas no se muestran, el caso de uso termina.
-|-
-|-
-
-|}
-
 ==='''CU_M09_11: Consultar estadísticas: Filtrar las gráficas consultadas'''===
 {| 
 !Caso de uso
