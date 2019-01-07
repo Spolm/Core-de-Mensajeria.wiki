@@ -184,13 +184,193 @@
 
 |}
 
-==='''CU_M09_05: Consultar estadísticas: Filtrar las gráficas consultadas'''===
+==='''CU_M09_05: Consultar Estadísticas: Número de compañías'''===
+{| 
+!Caso de uso
+|Consultar Estadísticas: Número de compañías
+|- 
+!Código
+|CU_M09_05
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión en el sistema.
+*2. El usuario debe ser administrador.
+*3. El usuario debe ser consultor.
+|-
+!Condición Final del Éxito
+|El usuario puede consultar el número de compañías.
+|-
+!Condición Final de Fallo
+|El usuario no puede consultar el número de compañías.
+|-
+!Actor Primario
+|*Usuario Administrador.
+*Usuario Consultor.
+|-
+!Disparador
+|Presionar botón “Estadísticas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona botón "Estadísticas" en el sidebar 
+*2. El sistema muestra la ventana de "Estadísticas".
+*3. El sistema muestra la estadística seleccionada con una gráfica. 
+*4. EL caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1 El usuario no presiona el botón entonces las estadísticas no se muestran, el caso de uso termina.
+|-
+|-
+
+|}
+
+==='''CU_M09_06: Consultar Estadísticas: Número de campañas'''===
+{| 
+!Caso de uso
+|Consultar Estadísticas: Número de compañas
+|- 
+!Código
+|CU_M09_06
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión en el sistema.
+*2. El usuario debe ser administrador.
+*3. El usuario debe ser consultor.
+|-
+!Condición Final del Éxito
+|El usuario puede consultar el número de compañas.
+|-
+!Condición Final de Fallo
+|El usuario no puede consultar el número de compañas.
+|-
+!Actor Primario
+|*Usuario Administrador.
+*Usuario Consultor.
+|-
+!Disparador
+|Presionar botón “Estadísticas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona botón "Estadísticas" en el sidebar 
+*2. El sistema muestra la ventana de "Estadísticas".
+*3. El sistema muestra la estadística seleccionada con una gráfica. 
+*4. EL caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1 El usuario no presiona el botón entonces las estadísticas no se muestran, el caso de uso termina.
+|-
+|-
+
+|}
+
+==='''CU_M09_07: Consultar Estadísticas: Número de canales'''===
+{| 
+!Caso de uso
+|Consultar Estadísticas: Número de canales
+|- 
+!Código
+|CU_M09_07
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión en el sistema.
+*2. El usuario debe ser administrador.
+*3. El usuario debe ser consultor.
+|-
+!Condición Final del Éxito
+|El usuario puede consultar el número de canales.
+|-
+!Condición Final de Fallo
+|El usuario no puede consultar el número de canales.
+|-
+!Actor Primario
+|*Usuario Administrador.
+*Usuario Consultor.
+|-
+!Disparador
+|Presionar botón “Estadísticas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona botón "Estadísticas" en el sidebar 
+*2. El sistema muestra la ventana de "Estadísticas".
+*3. El sistema muestra la estadística seleccionada con una gráfica. 
+*4. EL caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1 El usuario no presiona el botón entonces las estadísticas no se muestran, el caso de uso termina.
+|-
+|-
+
+|}
+
+==='''CU_M09_08: Consultar Estadísticas: Número de integradores'''===
+{| 
+!Caso de uso
+|Consultar Estadísticas: Número de integradores
+|- 
+!Código
+|CU_M09_08
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión en el sistema.
+*2. El usuario debe ser administrador.
+*3. El usuario debe ser consultor.
+|-
+!Condición Final del Éxito
+|El usuario puede consultar el número de integradores.
+|-
+!Condición Final de Fallo
+|El usuario no puede consultar el número de integradores.
+|-
+!Actor Primario
+|*Usuario Administrador.
+*Usuario Consultor.
+|-
+!Disparador
+|Presionar botón “Estadísticas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona botón "Estadísticas" en el sidebar 
+*2. El sistema muestra la ventana de "Estadísticas".
+*3. El sistema muestra la estadística seleccionada con una gráfica. 
+*4. EL caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1 El usuario no presiona el botón entonces las estadísticas no se muestran, el caso de uso termina.
+|-
+|-
+
+|}
+
+==='''CU_M09_09: Consultar estadísticas: Filtrar las gráficas consultadas'''===
 {| 
 !Caso de uso
 |Consultar estadística:Filtrar las gráficas consultadas
 |- 
 !Código
-|CU_M09_05
+|CU_M09_09
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -241,13 +421,13 @@
 
 |}
 
-==='''CU_M09_06: Cambiar tipo de gráfica en cada estadística'''===
+==='''CU_M09_10: Cambiar tipo de gráfica en cada estadística'''===
 {| 
 !Caso de uso
 |Cambiar tipo de gráfica
 |- 
 !Código
-|CU_M09_06
+|CU_M09_10
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -289,13 +469,13 @@
 |}
 
 
-==='''CU_M09_07: Actualizar estadísticas'''===
+==='''CU_M09_11: Actualizar estadísticas'''===
 {| 
 !Caso de uso
 |Cambiar tipo de gráfica
 |- 
 !Código
-|CU_M09_07
+|CU_M09_11
 |- 
 !colspan="2"|Precondiciones
 |-
