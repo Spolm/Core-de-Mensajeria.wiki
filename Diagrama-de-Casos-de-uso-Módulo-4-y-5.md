@@ -1,1 +1,1 @@
-![Diagrama de Casos de Uso Módulo 4 y 5](https://farm5.staticflickr.com/4917/44365465400_5b3bd548ee_b.jpg)
+![Diagrama de Casos de Uso Módulo 4 y 5](https://i.imgur.com/yK2zr7g.png)
